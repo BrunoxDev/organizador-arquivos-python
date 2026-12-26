@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **Python** · Nível: **básico**
 
 ## O que é
@@ -18,6 +18,10 @@ Usa pathlib para listar arquivos e shutil.move para mover cada um conforme o map
 
 Rode `python3 organizador.py /caminho/da/pasta` (sem argumento usa a pasta atual).
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-Automação de tarefas, manipulação de arquivos e CLI em Python.
+Neste projeto, desenvolvi e pratiquei:
+
+- Manipulação de arquivos e pastas com pathlib/shutil
+- Automação de tarefas em Python
+- Classificação por extensão de arquivo
